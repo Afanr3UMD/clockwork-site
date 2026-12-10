@@ -19,7 +19,7 @@ APP_NAME = "ClockWork"
 SUPPORT_EMAIL: str | None = "clockworkpros.app@gmail.com"
 
 # Matches TOS_VERSION in packages/shared/src/config.ts.
-LAST_UPDATED = "December 2, 2026"
+LAST_UPDATED = "December 10, 2026"
 
 ROOT = Path(__file__).parent
 
@@ -48,11 +48,10 @@ TERMS = [
     ("Your account",
      "You must be at least 18. Give accurate information, keep your password private, and use one account per "
      "person or business. You are responsible for what happens under your account."),
-    ("Pro subscriptions",
-     "Responding to job posts requires an active pro subscription, sold through the Apple App Store or Google Play "
-     "and billed by them. It renews automatically until you cancel in your store account settings. The subscription "
-     "buys the ability to respond; it does not guarantee replies, leads or work. Replying to a customer who messages "
-     "you first is free."),
+    ("Responding is free for pros, for now",
+     "Pros can respond to job posts free of charge. If we start charging for responding, we will tell you in the app "
+     "before anything is charged, and any subscription would be sold through the Apple App Store or Google Play and "
+     "billed by them. Responding does not guarantee replies, leads or work."),
     ("What you post",
      "You keep ownership of your photos, videos, posts, messages and reviews, and you give us permission to show "
      "them in the app. Only post things you have the right to share. Do not post anything illegal, hateful, "
@@ -62,8 +61,8 @@ TERMS = [
      "You can report any post, job, message, review or account, and you can block any user. We review reports and "
      "may remove content or suspend accounts that break these terms, usually within 24 hours. Contact us at {email}."),
     ("Things you may not do",
-     "Do not misuse the service: no scraping, no attempts to get around the response limits or subscription, no "
-     "impersonation, no contacting people for anything other than the job at hand, and no use of the app to break "
+     "Do not misuse the service: no scraping, no attempts to get around the response limits, no impersonation,"
+     " no contacting people for anything other than the job at hand, and no use of the app to break "
      "the law."),
     ("No warranties, limited liability",
      f"The app is provided as it is. To the fullest extent the law allows, {APP_NAME} is not liable for the acts or "
@@ -94,8 +93,8 @@ PRIVACY = [
      "are shown only to that job’s customer, and to our moderators."),
     ("Who we share it with",
      "We do not sell your information. We use service providers to run the app: Supabase (database, sign-in and file "
-     "storage), Expo (push notifications), and RevenueCat with Apple and Google (subscriptions). They handle your "
-     "data only to provide those services."),
+     "storage), Google (sending account emails such as sign-up confirmations and password reset codes), and Expo "
+     "(push notifications). They handle your data only to provide those services."),
     ("Your choices",
      "You can edit your profile, delete your posts, block users, turn off notifications, and delete your account in "
      "Settings, which permanently removes your profile and content. For anything else, write to {email}."),
@@ -117,11 +116,9 @@ SUPPORT = [
      "the address on your account and we’ll delete it for you."),
     ("Forgot your password",
      "On the sign-in screen, tap <strong>Forgot password?</strong>. We’ll email you a code to set a new one."),
-    ("Pro subscriptions",
-     "Subscriptions are sold and billed by Apple. To cancel, open the iPhone <strong>Settings</strong> app, tap your "
-     "name, then <strong>Subscriptions</strong>, then ClockWork. On a new phone, tap <strong>Restore purchases</strong> "
-     "on the subscription screen in ClockWork. For refunds, use "
-     '<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.'),
+    ("Is it free for pros?",
+     "Yes. Pros can respond to jobs free of charge right now, with nothing to buy or cancel. If that changes, we’ll "
+     "tell you in the app before anything is charged."),
     ("Paying a pro",
      "ClockWork doesn’t handle payments for jobs. If a pro shared a payment link, the payment is between you, the pro "
      "and that payment service, so contact the service about any problem with it."),
@@ -259,7 +256,7 @@ def build() -> None:
     page(
         path="support/index.html",
         title="Support",
-        description="Get help with ClockWork: contact us, report a problem, delete your account, reset your password or manage a pro subscription.",
+        description="Get help with ClockWork: contact us, report a problem, delete your account, or reset your password.",
         current="support/",
         body="<h1>Support</h1>\n" + sections(SUPPORT, raw_html=True),
     )
