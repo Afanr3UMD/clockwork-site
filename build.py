@@ -16,7 +16,7 @@ APP_NAME = "ClockWork"
 
 # The address people write to for help. None until it exists; the pages then
 # say it is coming soon instead of showing a placeholder address.
-SUPPORT_EMAIL: str | None = None
+SUPPORT_EMAIL: str | None = "clockworkpros.app@gmail.com"
 
 # Matches TOS_VERSION in packages/shared/src/config.ts.
 LAST_UPDATED = "December 2, 2026"
