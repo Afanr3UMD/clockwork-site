@@ -19,7 +19,7 @@ APP_NAME = "ClockWork"
 SUPPORT_EMAIL: str | None = "clockworkpros.app@gmail.com"
 
 # Matches TOS_VERSION in packages/shared/src/config.ts.
-LAST_UPDATED = "December 10, 2026"
+LAST_UPDATED = "December 11, 2026"
 
 ROOT = Path(__file__).parent
 
@@ -44,7 +44,8 @@ TERMS = [
      "through the app. A pro may show a link to their own payment service, such as Venmo, PayPal or Square; paying "
      f"that way is between you, the pro and that service, and {APP_NAME} does not process, hold, refund or guarantee "
      "those payments. Any agreement is strictly between the customer and the pro, and you are responsible for "
-     "checking licences, insurance, references and anything else that matters to you before hiring or accepting work."),
+     "checking licences, insurance, references and anything else that matters to you before hiring or "
+     "accepting work."),
     ("Your account",
      "You must be at least 18. Give accurate information, keep your password private, and use one account per "
      "person or business. You are responsible for what happens under your account."),
@@ -53,13 +54,15 @@ TERMS = [
      "before anything is charged, and any subscription would be sold through the Apple App Store or Google Play and "
      "billed by them. Responding does not guarantee replies, leads or work."),
     ("What you post",
-     "You keep ownership of your photos, videos, posts, messages and reviews, and you give us permission to show "
-     "them in the app. Only post things you have the right to share. Do not post anything illegal, hateful, "
-     "harassing, sexually explicit, deceptive or spammy, and do not post anyone’s private information. Reviews must "
-     "describe a real job honestly."),
+     f"You keep ownership of your photos, videos, posts, messages and reviews, and you give us permission to "
+     f"show them in the app. Only post things you have the right to share. There is no tolerance on {APP_NAME} "
+     f"for objectionable content or abusive users. Do not post anything illegal, hateful, harassing, "
+     f"threatening, sexually explicit, deceptive or spammy, and do not post anyone’s private information. Text "
+     f"with offensive words is blocked automatically. Reviews must describe a real job honestly."),
     ("Reporting, blocking and removal",
-     "You can report any post, job, message, review or account, and you can block any user. We review reports and "
-     "may remove content or suspend accounts that break these terms, usually within 24 hours. Contact us at {email}."),
+     "You can report any post, comment, job, message, review or account, and you can block any user, which "
+     "hides their content from you. We act on reports within 24 hours: we remove content that breaks these "
+     "terms and suspend or ban the accounts that posted it. Contact us at {email}."),
     ("Things you may not do",
      "Do not misuse the service: no scraping, no attempts to get around the response limits, no impersonation,"
      " no contacting people for anything other than the job at hand, and no use of the app to break "
@@ -85,19 +88,28 @@ PRIVACY = [
      "street address or your device’s GPS location."),
     ("How we use it",
      "To run the app: showing jobs to nearby pros, showing pros to nearby customers, delivering messages and "
-     "notifications, preventing abuse, and handling reports."),
+     "notifications, preventing abuse (including automatically checking the text you post for offensive "
+     "words), and handling reports."),
     ("What other people can see",
      "Customers: pros can see your name, town, and the jobs you post. Pros: anyone signed in can see your business "
      "profile, posts and reviews. Messages are visible only to the two people in the conversation, and to our "
      "moderators if one of you reports a message. Work updates a pro posts on a job (the status, note and any photo) "
      "are shown only to that job’s customer, and to our moderators."),
     ("Who we share it with",
-     "We do not sell your information. We use service providers to run the app: Supabase (database, sign-in and file "
-     "storage), Google (sending account emails such as sign-up confirmations and password reset codes), and Expo "
-     "(push notifications). They handle your data only to provide those services."),
+     "We do not sell your information. We use service providers to run the app: Supabase (database, sign-in "
+     "and file storage), Google (sending emails, such as sign-up confirmations, password reset codes and "
+     "report alerts to our team), and Expo (push notifications). Each of them may use your data only to "
+     "provide that service to us, and must protect it at least as well as this policy does."),
+    ("How long we keep it",
+     "We keep your information while your account is open. When you delete your account, we delete your "
+     "profile and everything you made, including your jobs, posts, photos, videos, reviews, reports and the "
+     "conversations you were in, from our database and file storage straight away. Copies in our service "
+     "providers’ backups and logs are gone within 30 days. Emails you send us, and alerts about reports, stay "
+     "in our support inbox only as long as we need them to deal with your request or the report."),
     ("Your choices",
-     "You can edit your profile, delete your posts, block users, turn off notifications, and delete your account in "
-     "Settings, which permanently removes your profile and content. For anything else, write to {email}."),
+     "You can edit your profile, delete your posts, block users, turn off notifications, and delete your "
+     "account in Settings, which permanently removes your profile and content and withdraws your consent to us"
+     " using your data. To ask for a copy of your data, or for anything else, write to {email}."),
     ("Children",
      f"{APP_NAME} is for adults. We do not knowingly collect information from anyone under 18."),
 ]
@@ -107,9 +119,9 @@ SUPPORT = [
     ("Contact us",
      "Email {email} with your question and the email address you use for ClockWork. We aim to reply within a day."),
     ("Report someone or something",
-     "Every post, job, message, review and profile in the app has a Report option, and you can block anyone. "
-     "We review reports, usually within 24 hours, and remove content or suspend accounts that break our "
-     '<a href="{root}terms/">Terms of Service</a>.'),
+     "Every post, comment, job, message, review and profile in the app has a Report option, and you can block "
+     "anyone. We act on reports within 24 hours and remove content or accounts that break our <a "
+     "href=\"{root}terms/\">Terms of Service</a>."),
     ("Delete your account",
      "In the app, open Settings from your Account or Profile tab and tap <strong>Delete account</strong>. This "
      "permanently removes your profile, jobs, posts, messages and photos. If you can’t sign in, email {email} from "
